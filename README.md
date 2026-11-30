@@ -2,7 +2,7 @@
 
 مستودع التوزيع الرسمي — كل حزم المنصات تُنشر هنا وتُقدَّم تلقائياً عبر قنوات التحديث في التطبيق.
 
-## الروابط الدائمة (آخر ريليز كامل — v1.17.113)
+## الروابط الدائمة (آخر ريليز كامل — v1.17.114)
 
 | المنصة | الرابط |
 | --- | --- |
@@ -13,7 +13,28 @@
 | لينكس (حزمة x64) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Linux-x64.zip |
 | أندرويد (APK) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Android.apk |
 
-## v1.17.113 — الريليز الكامل (latest): صفحة تقارير تعمل من أول لمسة + توليد بيانات لا ينكسر بالمفتاح الأجنبي
+## v1.17.114 — الريليز الكامل (latest): إزالة حقول المطبوعات — اسم الكاشير وغيره بنقرة
+
+**بلاغ المالك**: «امكانيه ازاله حقول من الفاتوره او الاصال على سبيل المثال حقل اسم الكاشير فبعض اصحاب المنظومات لايريدونه وغيره من الحقول».
+
+- **🖨️ صاحب النشاط يقرر ما يظهر على فاتورته وإيصاله بنفسه**: من مصمم المطبوعات (الإعدادات ← مصمم المطبوعات) اضغط على أي حقل بيانات في المعاينة — أو من قسم «حقول البيانات — إظهار / إخفاء» — ثم أدر مفتاح «إخفاء من المطبوعات». الحقل يختفي من الورق كلياً (طباعةً وPDF) ويظهر في المعاينة شبحاً باهتاً قابلاً للنقر كي تستعيده متى شئت.
+- **حقول A4 القابلة للإخفاء**: اسم العميل · طريقة الدفع · **اسم الكاشير** · الطلب (الطاولة/النوع) · مربعات التوقيعات — تسري على الفاتورة والسندات والتقارير وكشوف الحساب.
+- **حقول الإيصال الحراري**: رقم الإيصال · التاريخ والوقت · اسم العميل · هاتف العميل · **اسم الكاشير** · الطلب · باركود الرقم · سطر الشكر الختامي.
+- **الخيار مستقل لكل ورقة**: A4 على حدة والإيصال الحراري على حدة — وتصاميمك المحفوظة القديمة تُقرأ بلا أي انكسار (غياب الخيار = الحقل ظاهر كما كان).
+- نفس الميزة في تطبيق الهاتف v1.113 ومنظومة الكمبيوتر v1.9.29.
+
+- سجل التغيير الكامل: https://github.com/spos-systems/downloads/releases/tag/v1.17.114
+- أندرويد (APK — versionCode 116): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Android-v1.17.114.apk
+- أندرويد (Play Store AAB): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Android-v1.17.114-PLAY-UPLOAD.aab
+- أندرويد (خريطة R8 للتشويش): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Android-v1.17.114-mapping.txt.gz
+- ويندوز (حزمة x64): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Windows-x64-v1.17.114.zip
+- ويندوز (المثبّت الكامل NSIS): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.114.exe
+- لينكس (AppImage): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Linux-x64-v1.17.114.AppImage
+- لينكس (deb): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Linux-x64-v1.17.114.deb
+- لينكس (المثبّتان الرسوميان): https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Setup-linux-x64-v1.17.114.run · https://github.com/spos-systems/downloads/releases/download/v1.17.114/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.114.run
+- البصمات: [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.114/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.114/SHA256SUMS-Linux.txt) · [SHA256SUMS-Android.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.114/SHA256SUMS-Android.txt)
+
+## v1.17.113 — سابقاً: صفحة تقارير تعمل من أول لمسة + توليد بيانات لا ينكسر بالمفتاح الأجنبي
 
 **بلاغ المالك**: «تعذر التوليد insert or update on table financialtransactions violates fk_financialtransactions_users — اي عند توليد البيانات التجريبيه. ايضا في تطبيق الهاتف والكمبيوتر سواء السحابي او المحلي هناك مشكله قاتله في صفحه التقارير اولا زر التوليد لايعمل من اول مره ثانيا لو فتحت الكونبو واخترت عنيل ثم اردت اختيار الاخر فان الكنبو لايفتح وهناك قلتش مشابه في نوافذ التواريخ».
 
