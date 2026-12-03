@@ -2,7 +2,7 @@
 
 مستودع التوزيع الرسمي — كل حزم المنصات تُنشر هنا وتُقدَّم تلقائياً عبر قنوات التحديث في التطبيق.
 
-## الروابط الدائمة (آخر ريليز كامل — v1.17.114)
+## الروابط الدائمة (آخر ريليز كامل — v1.17.120)
 
 | المنصة | الرابط |
 | --- | --- |
@@ -13,7 +13,7 @@
 | لينكس (حزمة x64) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Linux-x64.zip |
 | أندرويد (APK) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Android.apk |
 
-## v1.17.120 — الدفع المقدّم والرصيد الدائن + تصحيح الدفعات الخاطئة (ريليز الكود جاهز — حزم الأجهزة تُرفع من بيئة البناء)
+## v1.17.120 — الريليز الكامل (latest): الدفع المقدّم والرصيد الدائن + تصحيح الدفعات الخاطئة بالإلغاء الموثّق
 
 💰 **الزبون يقدر يدفع مقدماً ويدفع أكثر من دينه — والباقي يبقى له في حسابه!**
 
@@ -24,7 +24,16 @@
 
 - سجل التغيير الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/tag/v1.17.120
 - أرشيف المصدر الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.120/SPOS-Cloud-source-v1.17.120.zip
-- ملاحظة النشر: إصدار عميل+خادم — بعد رفع حزم الأجهزة من بيئة البناء أعد نشر الحاوية (git pull && docker compose up -d --build).
+- أندرويد (APK — versionCode 121): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Android-v1.17.120.apk
+- أندرويد (Play Store AAB): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Android-v1.17.120-PLAY-UPLOAD.aab
+- أندرويد (خريطة R8 للتشويش): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Android-v1.17.120-mapping.txt.gz
+- ويندوز (حزمة x64): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Windows-x64-v1.17.120.zip
+- ويندوز (المثبّت الكامل NSIS): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.120.exe
+- لينكس (AppImage): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Linux-x64-v1.17.120.AppImage
+- لينكس (deb): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Linux-x64-v1.17.120.deb
+- لينكس (المثبّتان الرسوميان): https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Setup-linux-x64-v1.17.120.run · https://github.com/spos-systems/downloads/releases/download/v1.17.120/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.120.run
+- البصمات: [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.120/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.120/SHA256SUMS-Linux.txt) · [SHA256SUMS-Android.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.120/SHA256SUMS-Android.txt)
+- ملاحظة النشر: إصدار عميل+خادم — أعد نشر الحاوية (git pull && docker compose up -d --build).
 
 ## v1.17.119 — تصحيح أسعار خطة «مؤسسات» + هوية sowla وSEO في صفحة التعريف (خادمي)
 
@@ -36,7 +45,7 @@
 - أرشيف المصدر الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.119/SPOS-Cloud-source-v1.17.119.zip
 - ملاحظة النشر: إصدار خادمي — أعد نشر الحاوية (git pull && docker compose up -d --build).
 
-## v1.17.114 — الريليز الكامل (latest): إزالة حقول المطبوعات — اسم الكاشير وغيره بنقرة
+## v1.17.114 — إزالة حقول المطبوعات — اسم الكاشير وغيره بنقرة
 
 **بلاغ المالك**: «امكانيه ازاله حقول من الفاتوره او الاصال على سبيل المثال حقل اسم الكاشير فبعض اصحاب المنظومات لايريدونه وغيره من الحقول».
 
