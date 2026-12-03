@@ -13,6 +13,24 @@
 | لينكس (حزمة x64) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Linux-x64.zip |
 | أندرويد (APK) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Android.apk |
 
+## v1.17.121 — إصلاح الرصيد الدائن المتجمد عند الدفع بحقل فارغ (عميل+خادم)
+
+🔧 **بلاغ المالك**: «سببت خطأ فادح في pos-mobile-platform فكل عمليات البيع والدفع تفسد وتظهر حدث خطأ اثناء حفظ الفاتورة اصلحه رابنه وتحقق من بقيه المستودعات» — فُحصت السحابية أولاً: **عطل حفظ الفاتورة غير موجود فيها** (إعلان الرصيد خارج معاملة القاعدة من الأساس) وأُصلح عُطل ثانٍ وُجد فيها:
+
+- 🧊 **الرصيد الدائن كان متجمداً**: الدفع من نقطة البيع بترك حقل «المبلغ المدفوع» فارغاً (المسار اليومي الأشيع) كان يسجّل الفاتورة **مدفوعة نقدياً بالكامل** فلا يُخصم من رصيد الزبون شيء مهما بلغ — الرصيد يبقى جامداً في «الأرصدة الدائنة» والمعاينة تعد باستخدامه والمعاملة تنقضه.
+- ✅ **صار «رصيده أولاً والنقدي يسدّ الباقي»**: المدفوع الافتراضي عند الحقل الفارغ صار المتبقي بعد الرصيد — والرصيد ينقص فعلاً بعد كل فاتورة (مُتحقق حياً: رصيد 100 صار 90 بعد فاتورة بـ10). من كتب مبلغاً صريحاً فله ما كتب، ومن أطفأ زر الرصيد عاد السلوك القديم.
+- 📱 نفس الإصلاح في المحمولة v1.118 (الإصدار العاجل — عطل حفظ الفاتورة الذي ورثته v1.117 أُصلح هناك) والكمبيوتر v1.9.32.
+- 🚚 حزم ويندوز/لينكس الكاملة لم تُبنَ في هذه الموجة (قيود بيئة البناء) — الروابط الدائمة أعلاه تبقى على الريليز الكامل v1.17.120 حتى الموجة القادمة.
+
+- سجل التغيير الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/tag/v1.17.121
+- أرشيف المصدر الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Cloud-source-v1.17.121.zip
+- أندرويد (APK — versionCode 122): https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121.apk
+- أندرويد (Play Store AAB): https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Cloud-v1.17.121-playstore.aab
+- أندرويد (خريطة R8 للتشويش): https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121-mapping.txt.gz
+- البصمات: [SHA256SUMS-Android.txt](https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SHA256SUMS-Android.txt)
+- ملاحظة النشر: إصدار عميل+خادم — أعد نشر الحاوية (git pull && docker compose up -d --build).
+- 📲 المحمولة (نسخة الجهاز المستقلة): الإصدار العاجل v1.118 — https://github.com/spos-systems/pos-mobile-platform/releases/latest/download/SPOS-v1.118-release.apk
+
 ## v1.17.120 — الريليز الكامل (latest): الدفع المقدّم والرصيد الدائن + تصحيح الدفعات الخاطئة بالإلغاء الموثّق
 
 💰 **الزبون يقدر يدفع مقدماً ويدفع أكثر من دينه — والباقي يبقى له في حسابه!**
