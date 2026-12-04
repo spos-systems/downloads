@@ -2,7 +2,7 @@
 
 مستودع التوزيع الرسمي — كل حزم المنصات تُنشر هنا وتُقدَّم تلقائياً عبر قنوات التحديث في التطبيق.
 
-## الروابط الدائمة (آخر ريليز كامل — v1.17.120)
+## الروابط الدائمة (آخر ريليز كامل — v1.17.121)
 
 | المنصة | الرابط |
 | --- | --- |
@@ -20,14 +20,19 @@
 - 🧊 **الرصيد الدائن كان متجمداً**: الدفع من نقطة البيع بترك حقل «المبلغ المدفوع» فارغاً (المسار اليومي الأشيع) كان يسجّل الفاتورة **مدفوعة نقدياً بالكامل** فلا يُخصم من رصيد الزبون شيء مهما بلغ — الرصيد يبقى جامداً في «الأرصدة الدائنة» والمعاينة تعد باستخدامه والمعاملة تنقضه.
 - ✅ **صار «رصيده أولاً والنقدي يسدّ الباقي»**: المدفوع الافتراضي عند الحقل الفارغ صار المتبقي بعد الرصيد — والرصيد ينقص فعلاً بعد كل فاتورة (مُتحقق حياً: رصيد 100 صار 90 بعد فاتورة بـ10). من كتب مبلغاً صريحاً فله ما كتب، ومن أطفأ زر الرصيد عاد السلوك القديم.
 - 📱 نفس الإصلاح في المحمولة v1.118 (الإصدار العاجل — عطل حفظ الفاتورة الذي ورثته v1.117 أُصلح هناك) والكمبيوتر v1.9.32.
-- 🚚 حزم ويندوز/لينكس الكاملة لم تُبنَ في هذه الموجة (قيود بيئة البناء) — الروابط الدائمة أعلاه تبقى على الريليز الكامل v1.17.120 حتى الموجة القادمة.
+- 📦 **الموجة الكاملة نُشرت في هذا الريليز** — ويندوز ولينكس وأندرويد معاً، والروابط الدائمة أعلاه تشير الآن إلى v1.17.121.
 
+- ويندوز (المثبّت الكامل NSIS): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.121.exe
+- ويندوز (حزمة x64): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Windows-x64-v1.17.121.zip
+- لينكس (AppImage): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Linux-x64-v1.17.121.AppImage
+- لينكس (deb): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Linux-x64-v1.17.121.deb
+- لينكس (المثبّتان الرسوميان): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Setup-linux-x64-v1.17.121.run · https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.121.run
 - سجل التغيير الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/tag/v1.17.121
 - أرشيف المصدر الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Cloud-source-v1.17.121.zip
-- أندرويد (APK — versionCode 122): https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121.apk
-- أندرويد (Play Store AAB): https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Cloud-v1.17.121-playstore.aab
-- أندرويد (خريطة R8 للتشويش): https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121-mapping.txt.gz
-- البصمات: [SHA256SUMS-Android.txt](https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.121/SHA256SUMS-Android.txt)
+- أندرويد (APK — versionCode 122): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121.apk
+- أندرويد (Play Store AAB): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121-PLAY-UPLOAD.aab
+- أندرويد (خريطة R8 للتشويش): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121-mapping.txt.gz
+- البصمات: [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.121/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.121/SHA256SUMS-Linux.txt) · [SHA256SUMS-Android.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.121/SHA256SUMS-Android.txt)
 - ملاحظة النشر: إصدار عميل+خادم — أعد نشر الحاوية (git pull && docker compose up -d --build).
 - 📲 المحمولة (نسخة الجهاز المستقلة): الإصدار العاجل v1.118 — https://github.com/spos-systems/pos-mobile-platform/releases/latest/download/SPOS-v1.118-release.apk
 
