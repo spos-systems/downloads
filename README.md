@@ -2,7 +2,7 @@
 
 مستودع التوزيع الرسمي — كل حزم المنصات تُنشر هنا وتُقدَّم تلقائياً عبر قنوات التحديث في التطبيق.
 
-## الروابط الدائمة (آخر ريليز كامل — v1.17.121)
+## الروابط الدائمة (آخر ريليز كامل — v1.17.122)
 
 | المنصة | الرابط |
 | --- | --- |
@@ -13,6 +13,30 @@
 | لينكس (حزمة x64) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Linux-x64.zip |
 | أندرويد (APK) | https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Android.apk |
 
+## v1.17.122 — نظام الوحدات المتعددة الكامل: قطعة وكيس وكرتونة + شراء الكرتونة المغلقة وبيعها بالقطع
+
+📦 **طلب المالك**: «الوحدات لا تقتصر على اثنين — قطعة وكيس وكرتونة ولكل منها حجم مختلف» و«لا تنس الشراء — يمكن شراء كرتونة مغلقة وبيعها بالقطع» — نُفذ كاملاً على المنصات الثلاث بلا تربيك للمدخل ولا المستخدم:
+
+- 🧱 **سلسلة وحدات أي عدد**: القطعة أساس والكرتونة قمة وبينهما ما تريد (كيس يحتوي 12 قطعة…) — عمود واحد مترحّل آمناً فلا شيء يتكسر، والمنتجات القائمة تعمل كما كانت بالضبط.
+- 🛒 **إصلاح كارثة الشراء**: الشراء كان يتجاهل الوحدات كلياً — شراء «24 قطعة» كان يضيف **24 كرتونة** للمخزون! الآن منتقي وحدة لكل سطر (الكرتونة المغلقة افتراضياً) والمخزون يُوزن بمعامل الوحدة.
+- 🔄 **الدورة كاملة**: البيع بأي وحدة، والمرتجع (بيع وشراء) يحترم وحدة كل سطر، وتحويل عرض السعر وتعديل الفاتورة بمعامل وحدة السطر — شراء الكرتونة وبيعها قطعاً وأكياساً يعمل حرفياً.
+- 💰 **الأسعار بلا تعقيد**: سعر الكيس مشتق تلقائياً (سعر القطعة × 12) وبمستوى «جملة الجملة» من أسعار المستوى نفسه، وسعر صريح اختياري لكل وحدة.
+- 📱 نفس النظام في المحمولة v1.119 والكمبيوتر v1.9.33.
+- 📦 **الموجة الكاملة نُشرت في هذا الريليز** — ويندوز ولينكس وأندرويد معاً، والروابط الدائمة أعلاه تشير الآن إلى v1.17.122.
+
+- ويندوز (المثبّت الكامل NSIS): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.122.exe
+- ويندوز (حزمة x64): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Windows-x64-v1.17.122.zip
+- لينكس (AppImage): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Linux-x64-v1.17.122.AppImage
+- لينكس (deb): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Linux-x64-v1.17.122.deb
+- لينكس (المثبّتان الرسوميان): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Setup-linux-x64-v1.17.122.run · https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.122.run
+- سجل التغيير الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/tag/v1.17.122
+- أرشيف المصدر الكامل: https://github.com/spos-systems/pos-cloud-platform/releases/download/v1.17.122/SPOS-Cloud-source-v1.17.122.zip
+- أندرويد (APK — versionCode 123): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Android-v1.17.122.apk
+- أندرويد (Play Store AAB): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Cloud-v1.17.122-playstore.aab
+- أندرويد (خريطة R8 للتشويش): https://github.com/spos-systems/downloads/releases/download/v1.17.122/SPOS-Solah-Cloud-Android-v1.17.122-mapping.txt.gz
+- البصمات: [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.122/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.122/SHA256SUMS-Linux.txt) · [SHA256SUMS-Android.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.122/SHA256SUMS-Android.txt)
+- ملاحظة النشر: إصدار عميل+خادم — أعد نشر الحاوية (git pull && docker compose up -d --build) **ونفّذ `prisma migrate deploy`** (ترحيل UnitsJson).
+
 ## v1.17.121 — إصلاح الرصيد الدائن المتجمد عند الدفع بحقل فارغ (عميل+خادم)
 
 🔧 **بلاغ المالك**: «سببت خطأ فادح في pos-mobile-platform فكل عمليات البيع والدفع تفسد وتظهر حدث خطأ اثناء حفظ الفاتورة اصلحه رابنه وتحقق من بقيه المستودعات» — فُحصت السحابية أولاً: **عطل حفظ الفاتورة غير موجود فيها** (إعلان الرصيد خارج معاملة القاعدة من الأساس) وأُصلح عُطل ثانٍ وُجد فيها:
@@ -20,7 +44,7 @@
 - 🧊 **الرصيد الدائن كان متجمداً**: الدفع من نقطة البيع بترك حقل «المبلغ المدفوع» فارغاً (المسار اليومي الأشيع) كان يسجّل الفاتورة **مدفوعة نقدياً بالكامل** فلا يُخصم من رصيد الزبون شيء مهما بلغ — الرصيد يبقى جامداً في «الأرصدة الدائنة» والمعاينة تعد باستخدامه والمعاملة تنقضه.
 - ✅ **صار «رصيده أولاً والنقدي يسدّ الباقي»**: المدفوع الافتراضي عند الحقل الفارغ صار المتبقي بعد الرصيد — والرصيد ينقص فعلاً بعد كل فاتورة (مُتحقق حياً: رصيد 100 صار 90 بعد فاتورة بـ10). من كتب مبلغاً صريحاً فله ما كتب، ومن أطفأ زر الرصيد عاد السلوك القديم.
 - 📱 نفس الإصلاح في المحمولة v1.118 (الإصدار العاجل — عطل حفظ الفاتورة الذي ورثته v1.117 أُصلح هناك) والكمبيوتر v1.9.32.
-- 📦 **الموجة الكاملة نُشرت في هذا الريليز** — ويندوز ولينكس وأندرويد معاً، والروابط الدائمة أعلاه تشير الآن إلى v1.17.121.
+- 📦 الموجة الكاملة نُشرت في ريليز downloads — الروابط الدائمة الآن على v1.17.122.
 
 - ويندوز (المثبّت الكامل NSIS): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.121.exe
 - ويندوز (حزمة x64): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Windows-x64-v1.17.121.zip
@@ -34,7 +58,7 @@
 - أندرويد (خريطة R8 للتشويش): https://github.com/spos-systems/downloads/releases/download/v1.17.121/SPOS-Solah-Cloud-Android-v1.17.121-mapping.txt.gz
 - البصمات: [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.121/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.121/SHA256SUMS-Linux.txt) · [SHA256SUMS-Android.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.121/SHA256SUMS-Android.txt)
 - ملاحظة النشر: إصدار عميل+خادم — أعد نشر الحاوية (git pull && docker compose up -d --build).
-- 📲 المحمولة (نسخة الجهاز المستقلة): الإصدار العاجل v1.118 — https://github.com/spos-systems/pos-mobile-platform/releases/latest/download/SPOS-v1.118-release.apk
+- 📲 المحمولة (نسخة الجهاز المستقلة): v1.119 — https://github.com/spos-systems/pos-mobile-platform/releases/latest/download/SPOS-v1.119-release.apk
 
 ## v1.17.120 — الدفع المقدّم والرصيد الدائن + تصحيح الدفعات الخاطئة بالإلغاء الموثّق
 
