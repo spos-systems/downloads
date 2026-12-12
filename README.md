@@ -5,26 +5,27 @@
 **حصراً عبر متجر Google Play** (قرار المالك: لا أندرويد في المستودعات
 العامة أبداً).
 
-## ما الجديد في آخر إصدار (v1.17.126) — إجمالي دين العميل في نافذة نجاح البيع الآجل
+## ما الجديد في آخر إصدار (v1.17.127) — تحويل فاتورة الشراء إلى فاتورة بيع + حماية أقوى للترخيص
 
-**ببساطة:** حين تُتمّون بيعاً آجلاً لعميل معين، نافذة النجاح لم تعد
-تكتفي بإعلان الفاتورة — صارت تُظهر معها مباشرة **إجمالي دين العميل**
-وتفاصيله المهمة، فتعرفون موقفه الكلي بنظرة واحدة قبل أن تغادروا
-النافذة:
+**ببساطة:** إصدار يجمع ميزة جديدة صغيرة لا تزعج من لا يستخدمها، وتحصيناً
+مهماً للترخيص:
 
-- 💰 **إجمالي دين العميل الآن** (بعد إضافة هذه الفاتورة) بخط بارز —
-  بنفس معادلة إدارة الديون الموثوقة (غير المسدد من مبيعاته −
-  مرتجعات الآجل + صرف − قبض)، لا رقم منفصل
-- 📋 **دينه قبل هذه الفاتورة**: «دينه كان كذا» أو «هذه أول دين عليه»
-- 🧾 **عدد فواتيره غير المسددة** كاملة، مع **رقم أقدم فاتورة وتاريخها
-  وعمرها بالأيام**
-- ⏰ **تنبيه صريح** إن تجاوزت أقدم فاتورة مهلة السماح المحددة في
-  إعدادات الديون
-- 💳 الدفع الجزئي استفاد أيضاً: سطر إجمالي الدين يظهر تحته
+- 🛒 **تحويل فاتورة شراء إلى فاتورة بيع بضغطة**: في تفاصيل أي فاتورة
+  شراء زر «تحويل إلى فاتورة بيع» يفتح أصنافها كلها في سلة نقطة البيع
+  مباشرة بأسعار البيع — الكميات تُحوَّل بوحدة المخزون (كرتونة الـ24 =
+  24 قطعة)، وأصناف المتغيرات تُترك للإضافة اليدوية. الزر داخل تفاصيل
+  فاتورة الشراء فقط، ولا نافذة ولا تنبيه لمن لا يستخدم الميزة، وإن
+  كانت السلة فيها أصناف فاستئذان قبل الاستبدال.
+- 🔐 **حماية أقوى للترخيص**: كل رد من خادم التراخيص يُفحص توقيعه الرقمي
+  ويُقارن حرفياً بما هو موقّع، فلا يُفتح التطبيق إلا على ترخيص صادر من
+  SPOS فعلاً، والترخيص مرتبط بجهازكم — ولا يعمل مفتاح صدر لجهاز آخر.
+- ⏱️ **إغلاق تلقائي عند انتهاء الصلاحية أثناء العمل**: خلال دقيقة كحد
+  أقصى — لا بيع ولا طباعة بعد انتهاء الترخيص.
+- ✅ **لا شيء يتكسر**: يعمل مع كل إصدارات خادم التراخيص، ولا مخطط
+  بيانات يُمس — التحديث فوق أي نسخة بلا فقدان بيانات.
 
-وصل التحديث إلى سورس المنظومة (ويب + أندرويد بنفس الموجة: بنية 132 /
-كاش 135) والمثبّتان الخفيفان أدناه دائماً على أحدث إصدار تلقائياً فلا
-تحتاجون فعل شيء.
+وصل التحديث إلى سورس المنظومة (ويب + سطح المكتب) والمثبّتان الخفيفان
+أدناه دائماً على أحدث إصدار تلقائياً فلا تحتاجون فعل شيء.
 
 ## التثبيت بمنتهى البساطة
 
@@ -38,18 +39,18 @@
 المثبّتان الخفيفان أعلاه **دائماً على أحدث إصدار** تلقائياً — لا حاجة
 للعودة إلى هذه الصفحة بعدها.
 
-## حزمة الإصدار الكاملة (v1.17.126) — للتنزيل اليدوي
+## حزمة الإصدار الكاملة (v1.17.127) — للتنزيل اليدوي
 
 | المنصة | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.126.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.126.exe) |
-| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.126.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SPOS-Solah-Cloud-Windows-x64-v1.17.126.zip) |
-| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.126.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SPOS-Solah-Cloud-Linux-x64-v1.17.126.AppImage) |
-| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.126.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SPOS-Solah-Cloud-Linux-x64-v1.17.126.deb) |
-| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.126.run](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.126.run) |
-| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.126.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SPOS-Solah-Cloud-Linux-x64-v1.17.126.zip) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.127.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.127.exe) |
+| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.127.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SPOS-Solah-Cloud-Windows-x64-v1.17.127.zip) |
+| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.127.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SPOS-Solah-Cloud-Linux-x64-v1.17.127.AppImage) |
+| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.127.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SPOS-Solah-Cloud-Linux-x64-v1.17.127.deb) |
+| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.127.run](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.127.run) |
+| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.127.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SPOS-Solah-Cloud-Linux-x64-v1.17.127.zip) |
 
-**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.126/SHA256SUMS-Linux.txt)
+**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.127/SHA256SUMS-Linux.txt)
 
 ## قواعد هذا المستودع (ميثاق النشر الدائم)
 
@@ -58,7 +59,7 @@
 1. **لا أندرويد هنا أبداً** — توزيع أندرويد وتحديثه من متجر Google Play
    حصراً (قنوات التحديث الداخلية تعتمد متجر جوجل أصلاً).
 2. **لا تكرار للأصول** — كل حزمة تُرفع مرة واحدة باسمها المرقّم
-   (`-v1.17.126`)؛ لا نسخ ثانية بأسماء ثابتة (كانت تضاعف حجم كل ريليز).
+   (`-v1.17.127`)؛ لا نسخ ثانية بأسماء ثابتة (كانت تضاعف حجم كل ريليز).
    الاستثناء الوحيد: مثبّتا التشغيل الخفيفان أعلاه (يخاطبهما الرابط
    الدائم `releases/latest/download/…`).
 3. **وصف ودود لكل تحديث** — أول كل ريليز فقرة «ما الجديد ببساطة»
