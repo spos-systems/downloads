@@ -5,20 +5,19 @@
 **حصراً عبر متجر Google Play** (قرار المالك: لا أندرويد في المستودعات
 العامة أبداً).
 
-## ما الجديد في آخر إصدار (v1.17.128) — الحوالات + إغلاق اليومية بكل طرق الدفع
+## ما الجديد في آخر إصدار (v1.17.129) — ترتيب أزرار الدفع + دعم الأجهزة اللوحية
 
-**ببساطة:** السوق يطلب الحوالات بقوة، والخزينة تُغلق الآن بكل الطرق لا
-بالنقدي وحده:
+**ببساطة:** أزرار الدفع في الهاتف صارت أنظف، والأجهزة اللوحية ذات
+الشاشات الواسعة صارت تحصل على واجهة الحاسوب كاملة:
 
-- 🛒 **دفع بحوالة في كل مكان**: زر «دفع بحوالة» في نقطة البيع، وخيار
-  «حوالة» في دفع فواتير الشراء، وفي تحصيل الديون وسداد المورود والسندات —
-  الحوالة لا تلمس درج النقد لكنها تُحصر على الوردية فلا يفلت منها الإقفال.
-- 🧾 **إغلاق اليومية بجميع طرق الدفع**: نافذة إغلاق الوردية تعرض النقدي
-  (درج) المتوقع والفعلي، وإيراد البطاقات، وإيراد الحوالات، وإجمالي اليومية
-  بكل الطرق — وتقرير الإقفال المطبوع يفصلها كلها.
-- 🛠️ **إصلاح حزمة تحديث ويندوز**: حزمة v1.17.128 السابقة كانت تُرفض
-  برسالة «الملف التنفيذي مفقود» — أُصلحت البنية في هذا الإصدار، والمثبّت
-  الجميل أدناه يعمل الآن كالمعتاد.
+- 📱 **ترتيب أنظف لأزرار الدفع في الهاتف**: زر «دفع نقدي» — الأكثر
+  استعمالاً — صار بارزاً بعرض الصف كاملاً، وتحته بطاقة|حوالة ثم
+  آجل|مبدئية في صفين متناظرين — لا زر يتيم شكله مبتور.
+- 🖥️ **الأجهزة اللوحية والشاشات الواسعة (600dp+)**: صفحة نقطة البيع
+  بعمودين (السلة يميناً والمنتجات يساراً) مثل منظومة الويندوز، وجميع
+  النوافذ أعرض درجة كاملة، والقوائم بعمود التصفية الجانبي.
+- ✅ **الهاتف الضيق والكمبيوتر كما هما تماماً** — التحسين للأجهزة
+  الواسعة فقط.
 - ✅ **لا شيء يتكسر**: التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
 
 وصل التحديث إلى سورس المنظومة (ويب + سطح المكتب) والمثبّتان الخفيفان
@@ -36,18 +35,18 @@
 المثبّتان الخفيفان أعلاه **دائماً على أحدث إصدار** تلقائياً — لا حاجة
 للعودة إلى هذه الصفحة بعدها.
 
-## حزمة الإصدار الكاملة (v1.17.128) — للتنزيل اليدوي
+## حزمة الإصدار الكاملة (v1.17.129) — للتنزيل اليدوي
 
 | المنصة | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.128.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.128.exe) |
-| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.128.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SPOS-Solah-Cloud-Windows-x64-v1.17.128.zip) |
-| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.128.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SPOS-Solah-Cloud-Linux-x64-v1.17.128.AppImage) |
-| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.128.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SPOS-Solah-Cloud-Linux-x64-v1.17.128.deb) |
-| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.128.run](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.128.run) |
-| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.128.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SPOS-Solah-Cloud-Linux-x64-v1.17.128.zip) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.129.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.129.exe) |
+| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.129.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Windows-x64-v1.17.129.zip) |
+| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.129.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Linux-x64-v1.17.129.AppImage) |
+| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.129.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Linux-x64-v1.17.129.deb) |
+| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.129.run](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.129.run) |
+| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.129.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Linux-x64-v1.17.129.zip) |
 
-**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.128/SHA256SUMS-Linux.txt)
+**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SHA256SUMS-Linux.txt)
 
 ## قواعد هذا المستودع (ميثاق النشر الدائم)
 
@@ -56,7 +55,7 @@
 1. **لا أندرويد هنا أبداً** — توزيع أندرويد وتحديثه من متجر Google Play
    حصراً (قنوات التحديث الداخلية تعتمد متجر جوجل أصلاً).
 2. **لا تكرار للأصول** — كل حزمة تُرفع مرة واحدة باسمها المرقّم
-   (`-v1.17.128`)؛ لا نسخ ثانية بأسماء ثابتة (كانت تضاعف حجم كل ريليز).
+   (`-v1.17.129`)؛ لا نسخ ثانية بأسماء ثابتة (كانت تضاعف حجم كل ريليز).
    الاستثناء الوحيد: مثبّتا التشغيل الخفيفان أعلاه (يخاطبهما الرابط
    الدائم `releases/latest/download/…`).
 3. **وصف ودود لكل تحديث** — أول كل ريليز فقرة «ما الجديد ببساطة»
@@ -67,6 +66,9 @@
 <details>
 <summary>الإصدارات السابقة</summary>
 
+- **v1.17.128** — دفع بحوالة في البيع والشراء والديون والسندات + إغلاق
+  اليومية بجميع طرق الدفع (البطاقة والحوالة مع النقدي) + إصلاح حزمة
+  تحديث ويندوز.
 - **v1.17.125** — النوافذ لا تتقلص على شاشات الكمبيوتر الكبيرة (حد
   أدنى لعرض كل نافذة) + نافذة المنتج أوسع بعمودين + زر «تعرف على
   المنظومة» يعمل في دخول نسخة سطح المكتب.
