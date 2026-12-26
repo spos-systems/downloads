@@ -5,20 +5,20 @@
 **حصراً عبر متجر Google Play** (قرار المالك: لا أندرويد في المستودعات
 العامة أبداً).
 
-## ما الجديد في آخر إصدار (v1.17.129) — ترتيب أزرار الدفع + دعم الأجهزة اللوحية
+## ما الجديد في آخر إصدار (v1.17.130) — ملصقات الباركود بمقاسين
 
-**ببساطة:** أزرار الدفع في الهاتف صارت أنظف، والأجهزة اللوحية ذات
-الشاشات الواسعة صارت تحصل على واجهة الحاسوب كاملة:
+**ببساطة:** ملصقات الباركود صارت بمقاسين — بجانب مقاس 50×30مم المعروف
+صار لديكم مقاس **38×25مم**: الأكثر تداولاً في السوق الليبي للتسعير
+السريع (مدمج يناسب أغلب علب المواد الغذائية والأدوية والمخازن، مقابل
+50×30مم الأكبر مساحةً للاسم والسعر):
 
-- 📱 **ترتيب أنظف لأزرار الدفع في الهاتف**: زر «دفع نقدي» — الأكثر
-  استعمالاً — صار بارزاً بعرض الصف كاملاً، وتحته بطاقة|حوالة ثم
-  آجل|مبدئية في صفين متناظرين — لا زر يتيم شكله مبتور.
-- 🖥️ **الأجهزة اللوحية والشاشات الواسعة (600dp+)**: صفحة نقطة البيع
-  بعمودين (السلة يميناً والمنتجات يساراً) مثل منظومة الويندوز، وجميع
-  النوافذ أعرض درجة كاملة، والقوائم بعمود التصفية الجانبي.
-- ✅ **الهاتف الضيق والكمبيوتر كما هما تماماً** — التحسين للأجهزة
-  الواسعة فقط.
-- ✅ **لا شيء يتكسر**: التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
+- 🏷️ **منتقي «مقاس الملصق»** في نافذة طباعة الباركود — والاختيار يُحفظ
+  تلقائياً على جهازكم فلا تعيدونه كل مرة.
+- 🖨️ **كل شيء يتكيّف مع المقاس المختار**: الورق والمحتوى والباركود
+  والسعر و«حفظ PDF» — كله بمقاس الملصق الذي اخترتموه.
+- 📱 وعلى الهاتف صار حوار الطباعة يفتح بورق ملصق حقيقي بمقاسه (كان
+  يفتح بورق A4 فيُقص المحتوى).
+- ✅ **لا شيء آخر يتغير**: التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
 
 وصل التحديث إلى سورس المنظومة (ويب + سطح المكتب) والمثبّتان الخفيفان
 أدناه دائماً على أحدث إصدار تلقائياً فلا تحتاجون فعل شيء.
@@ -35,18 +35,18 @@
 المثبّتان الخفيفان أعلاه **دائماً على أحدث إصدار** تلقائياً — لا حاجة
 للعودة إلى هذه الصفحة بعدها.
 
-## حزمة الإصدار الكاملة (v1.17.129) — للتنزيل اليدوي
+## حزمة الإصدار الكاملة (v1.17.130) — للتنزيل اليدوي
 
 | المنصة | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.129.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.129.exe) |
-| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.129.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Windows-x64-v1.17.129.zip) |
-| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.129.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Linux-x64-v1.17.129.AppImage) |
-| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.129.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Linux-x64-v1.17.129.deb) |
-| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.129.run](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.129.run) |
-| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.129.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SPOS-Solah-Cloud-Linux-x64-v1.17.129.zip) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.130.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.130.exe) |
+| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.130.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SPOS-Solah-Cloud-Windows-x64-v1.17.130.zip) |
+| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.130.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SPOS-Solah-Cloud-Linux-x64-v1.17.130.AppImage) |
+| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.130.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SPOS-Solah-Cloud-Linux-x64-v1.17.130.deb) |
+| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.130.run](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.130.run) |
+| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.130.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SPOS-Solah-Cloud-Linux-x64-v1.17.130.zip) |
 
-**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.129/SHA256SUMS-Linux.txt)
+**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.130/SHA256SUMS-Linux.txt)
 
 ## قواعد هذا المستودع (ميثاق النشر الدائم)
 
@@ -66,6 +66,8 @@
 <details>
 <summary>الإصدارات السابقة</summary>
 
+- **v1.17.129** — ترتيب أنظف لأزرار الدفع في الهاتف + دعم كامل للأجهزة
+  اللوحية (نقطة البيع بعمودين + نوافذ أعرض).
 - **v1.17.128** — دفع بحوالة في البيع والشراء والديون والسندات + إغلاق
   اليومية بجميع طرق الدفع (البطاقة والحوالة مع النقدي) + إصلاح حزمة
   تحديث ويندوز.
