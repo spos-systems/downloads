@@ -5,7 +5,31 @@
 **حصراً عبر متجر Google Play** (قرار المالك: لا أندرويد في المستودعات
 العامة أبداً).
 
-## ما الجديد في آخر إصدار (v1.17.132) — نافذة طباعة ملصق الباركود: نسخة حرفية من الكمبيوتر
+## ما الجديد في آخر إصدار (v1.17.134) — ملصق 38×25مم يطبع في حدوده بالضبط
+
+**ببساطة:** ملصق الباركود الصغير **38×25مم** كان يطبع أكبر من الملصق
+الذي يشتريه الزبون فيخرج الباركود والنصوص من حدوده — **الآن كل عنصر
+يطبع في مكانه بالضبط** كما على الملصق الكبير 50×30مم (الذي بقي ممتازاً
+كما هو بلا مساس):
+
+- 🖨️ **جذر المشكلة شُحّن**: خط الملصقات كان يضيف مسافة عمودية ضخمة
+  فوق وتحت كل سطر فيتراكم المحتوى فوق ما يحتمل الملصق الصغير ويفيض من
+  حدوده — الآن كل سطر بمقاسه الصحيح الحقيقي.
+- 🏷️ **كل مقاس بمقاس الملصق**: اسم النشاط والرقم واسم المنتج والسعر —
+  كلها الآن بنسبة الملصق الصغير بدل مقاسات الملصق الكبير نفسها.
+- 📱 **ومعها نافذة المنتج في الشاشات الضيقة**: الفئة سطر كامل أولاً ثم
+  الباركود سطر كامل تحت الفئة بعرض النافذة — وزر (+) إضافة الفئة يبقى
+  داخل النافذة دائماً فلا تمرير أفقي.
+- 💡 **نصيحة الطباعة الدقيقة**: لطباعة 1:1 تماماً كما الكبير، اجعل مقاس
+  الورق في إعدادات تعريف طابعتك (Printing Preferences) مطابقاً للمقاس
+  المختار — 50×30مم للكبير و38×25مم للصغير.
+- ✅ التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
+
+وصل التحديث إلى سورس المنظومة (ويب + سطح المكتب + أندرويد من المتجر)
+والمثبّتان الخفيفان أدناه دائماً على أحدث إصدار تلقائياً فلا تحتاجون
+فعل شيء.
+
+## ما الجديد في (v1.17.132) — نافذة طباعة ملصق الباركود: نسخة حرفية من الكمبيوتر
 
 **ببساطة:** نافذة طباعة ملصق الباركود في السحابية صارت هي نافذة الكمبيوتر
 نفسها — البنية والأزرار والنصوص كما هي بلا أي جلدٍ يحرفها:
@@ -36,18 +60,18 @@
 المثبّتان الخفيفان أعلاه **دائماً على أحدث إصدار** تلقائياً — لا حاجة
 للعودة إلى هذه الصفحة بعدها.
 
-## حزمة الإصدار الكاملة (v1.17.132) — للتنزيل اليدوي
+## حزمة الإصدار الكاملة (v1.17.134) — للتنزيل اليدوي
 
 | المنصة | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.132.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.132.exe) |
-| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.132.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SPOS-Solah-Cloud-Windows-x64-v1.17.132.zip) |
-| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.132.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SPOS-Solah-Cloud-Linux-x64-v1.17.132.AppImage) |
-| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.132.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SPOS-Solah-Cloud-Linux-x64-v1.17.132.deb) |
-| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.132.run](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.132.run) |
-| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.132.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SPOS-Solah-Cloud-Linux-x64-v1.17.132.zip) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.134.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.134.exe) |
+| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.134.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Windows-x64-v1.17.134.zip) |
+| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.134.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Linux-x64-v1.17.134.AppImage) |
+| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.134.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Linux-x64-v1.17.134.deb) |
+| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.134.run](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.134.run) |
+| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.134.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Linux-x64-v1.17.134.zip) |
 
-**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.132/SHA256SUMS-Linux.txt)
+**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SHA256SUMS-Linux.txt)
 
 ## قواعد هذا المستودع (ميثاق النشر الدائم)
 
