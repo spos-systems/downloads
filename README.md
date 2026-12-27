@@ -5,24 +5,23 @@
 **حصراً عبر متجر Google Play** (قرار المالك: لا أندرويد في المستودعات
 العامة أبداً).
 
-## ما الجديد في آخر إصدار (v1.17.134) — ملصق 38×25مم يطبع في حدوده بالضبط
+## ما الجديد في آخر إصدار (v1.17.135) — زرا تكبير وتصغير حجم الطباعة في نافذة الباركود نفسها
 
-**ببساطة:** ملصق الباركود الصغير **38×25مم** كان يطبع أكبر من الملصق
-الذي يشتريه الزبون فيخرج الباركود والنصوص من حدوده — **الآن كل عنصر
-يطبع في مكانه بالضبط** كما على الملصق الكبير 50×30مم (الذي بقي ممتازاً
-كما هو بلا مساس):
+**ببساطة:** بعد إصلاح مقاسات الملصق الصغير ما زالت الطباعة تظهر كبيرة
+عند بعض العملاء (بحسب تعريف طابعتهم) — **الآن لكل زبون زران − / + في
+نافذة طباعة الباركود نفسها يقبضان على كامل المحتوى معاً** (الخطوط
+والشريط والسعر) فيصغّره أو يكبّره حتى يستقر كل شيء داخل ملصقه الفعلي،
+والقيمة تُحفظ تلقائياً لجهازه فلا يعيد الضبط أبداً:
 
-- 🖨️ **جذر المشكلة شُحّن**: خط الملصقات كان يضيف مسافة عمودية ضخمة
-  فوق وتحت كل سطر فيتراكم المحتوى فوق ما يحتمل الملصق الصغير ويفيض من
-  حدوده — الآن كل سطر بمقاسه الصحيح الحقيقي.
-- 🏷️ **كل مقاس بمقاس الملصق**: اسم النشاط والرقم واسم المنتج والسعر —
-  كلها الآن بنسبة الملصق الصغير بدل مقاسات الملصق الكبير نفسها.
-- 📱 **ومعها نافذة المنتج في الشاشات الضيقة**: الفئة سطر كامل أولاً ثم
-  الباركود سطر كامل تحت الفئة بعرض النافذة — وزر (+) إضافة الفئة يبقى
-  داخل النافذة دائماً فلا تمرير أفقي.
-- 💡 **نصيحة الطباعة الدقيقة**: لطباعة 1:1 تماماً كما الكبير، اجعل مقاس
-  الورق في إعدادات تعريف طابعتك (Printing Preferences) مطابقاً للمقاس
-  المختار — 50×30مم للكبير و38×25مم للصغير.
+- 🔍 **زرا − و+ بخطوة 5%** في نطاق 60–140% مع عرض النسبة (مثل 85%)
+  وزر «إرجاع» إلى 100% — تصغير كامل المحتويات بمعامل واحد فلا يتشوه
+  التناسب بين الباركود والنصوص أبداً.
+- 💾 **الحفظ تلقائي فور الضغط** لكل جهاز — كل طبعة تالية تخرج بنفس
+  النسبة بلا إعادة ضبط.
+- 👁️ **المعاينة أمام عينك**: معاينة الملصق في النافذة تتقلص وتتضخم
+  بنفس المعامل لحظة الضغط — ترى النتيجة قبل أن تطبع.
+- 🖨️ **يعمل في الوضعين**: طابعة الملصقات (50×30 و38×25مم) وشبكة A4
+  معاً — و100% تعني الطباعة كما كانت في v1.17.134 بالضبط.
 - ✅ التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
 
 وصل التحديث إلى سورس المنظومة (ويب + سطح المكتب + أندرويد من المتجر)
@@ -60,18 +59,18 @@
 المثبّتان الخفيفان أعلاه **دائماً على أحدث إصدار** تلقائياً — لا حاجة
 للعودة إلى هذه الصفحة بعدها.
 
-## حزمة الإصدار الكاملة (v1.17.134) — للتنزيل اليدوي
+## حزمة الإصدار الكاملة (v1.17.135) — للتنزيل اليدوي
 
 | المنصة | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.134.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.134.exe) |
-| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.134.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Windows-x64-v1.17.134.zip) |
-| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.134.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Linux-x64-v1.17.134.AppImage) |
-| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.134.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Linux-x64-v1.17.134.deb) |
-| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.134.run](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.134.run) |
-| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.134.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SPOS-Solah-Cloud-Linux-x64-v1.17.134.zip) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.135.exe](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SPOS-Solah-Cloud-Windows-Setup-x64-v1.17.135.exe) |
+| ويندوز — حزمة x64 | [SPOS-Solah-Cloud-Windows-x64-v1.17.135.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SPOS-Solah-Cloud-Windows-x64-v1.17.135.zip) |
+| لينكس — AppImage (أي توزيعة) | [SPOS-Solah-Cloud-Linux-x64-v1.17.135.AppImage](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SPOS-Solah-Cloud-Linux-x64-v1.17.135.AppImage) |
+| لينكس — .deb (أوبونتو/ديبيان/منت) | [SPOS-Solah-Cloud-Linux-x64-v1.17.135.deb](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SPOS-Solah-Cloud-Linux-x64-v1.17.135.deb) |
+| لينكس — مثبّت رسومي دون اتصال (USB) | [SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.135.run](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SPOS-Solah-Cloud-Setup-Offline-linux-x64-v1.17.135.run) |
+| لينكس — حزمة x64 | [SPOS-Solah-Cloud-Linux-x64-v1.17.135.zip](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SPOS-Solah-Cloud-Linux-x64-v1.17.135.zip) |
 
-**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.134/SHA256SUMS-Linux.txt)
+**البصمات:** [SHA256SUMS.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SHA256SUMS.txt) · [SHA256SUMS-Linux.txt](https://github.com/spos-systems/downloads/releases/download/v1.17.135/SHA256SUMS-Linux.txt)
 
 ## قواعد هذا المستودع (ميثاق النشر الدائم)
 
@@ -91,6 +90,11 @@
 <details>
 <summary>الإصدارات السابقة</summary>
 
+- **v1.17.134** — ملصق 38×25مم يطبع في حدوده بالضبط (شُحّن من جذره:
+  صندوق سطر Cairo الضخم كان يفيض فوق 23مم — line-height صريح ومقاسات
+  بنسبة الملصق؛ الكبير 50×30مم لم يُمس) + نافذة المنتج في الشاشات الضيقة.
+- **v1.17.132** — نافذة طباعة ملصق الباركود نسخة حرفية من الكمبيوتر
+  (معايرة + متغيرات SKU + تفضيلات لكل جهاز + بطاقتا المقاس 50×30/38×25مم).
 - **v1.17.131** — نافذة طباعة ملصق الباركود كاملة من نسخة الكمبيوتر
   (معايرة + متغيرات SKU + تفضيلات محفوظة لكل جهاز).
 - **v1.17.130** — ملصقات الباركود بمقاسين (50×30مم و38×25مم الشائع في
